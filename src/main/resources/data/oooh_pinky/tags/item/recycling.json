@@ -10,8 +10,17 @@
     "oooh_pinky:rose_gold_pickaxe",
     "oooh_pinky:rose_gold_axe",
     "oooh_pinky:rose_gold_hoe",
+    "oooh_pinky:rose_gold_horse_armor",
     {
       "id": "oooh_pinky:rose_gold_knife",
+      "required": false
+    },
+    {
+      "id": "oooh_pinky:rose_gold_spear",
+      "required": false
+    },
+    {
+      "id": "oooh_pinky:rose_gold_nautilus_armor",
       "required": false
     }
   ]

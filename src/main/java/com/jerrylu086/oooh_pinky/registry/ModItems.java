@@ -2,6 +2,7 @@ package com.jerrylu086.oooh_pinky.registry;
 
 import com.jerrylu086.oooh_pinky.OoohPinky;
 import com.jerrylu086.oooh_pinky.compat.farmersdelight.FDCompat;
+import com.jerrylu086.oooh_pinky.compat.vanillabackport.VBCompat;
 import com.jerrylu086.oooh_pinky.items.PiglinNeutralArmor;
 import com.jerrylu086.oooh_pinky.items.SimpleBarterItem;
 import com.jerrylu086.oooh_pinky.items.tiers.ModItemTier;
@@ -54,6 +55,10 @@ public class ModItems {
             () -> new PiglinNeutralArmor(ModArmorMaterials.ROSE_GOLD, ArmorItem.Type.BOOTS,
                     new Item.Properties().durability(ArmorItem.Type.BOOTS.getDurability(21))));
 
+    public static final DeferredItem<AnimalArmorItem> ROSE_GOLD_HORSE_ARMOR = ITEMS.register("rose_gold_horse_armor",
+            () -> new AnimalArmorItem(ModArmorMaterials.ROSE_GOLD, AnimalArmorItem.BodyType.EQUESTRIAN, false,
+                    new Item.Properties().stacksTo(1)));
+
     public static void addToTabs(BuildCreativeModeTabContentsEvent event) {
         // Man this is soo freaking long
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
@@ -71,6 +76,10 @@ public class ModItems {
             event.insertAfter(new ItemStack(Items.GOLDEN_BOOTS), new ItemStack(ROSE_GOLD_LEGGINGS.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(Items.GOLDEN_BOOTS), new ItemStack(ROSE_GOLD_CHESTPLATE.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(new ItemStack(Items.GOLDEN_BOOTS), new ItemStack(ROSE_GOLD_HELMET.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(new ItemStack(Items.GOLDEN_HORSE_ARMOR), new ItemStack(ROSE_GOLD_HORSE_ARMOR.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+        }
+        if (ModList.get().isLoaded("vanillabackport")) {
+            VBCompat.addToTabs(event);
         }
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.insertAfter(new ItemStack(Items.GOLD_NUGGET), new ItemStack(ROSE_GOLD_NUGGET.get()), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);

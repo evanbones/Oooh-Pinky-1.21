@@ -21,7 +21,8 @@ public class ModArmorMaterials {
                     ArmorItem.Type.BOOTS, 2,
                     ArmorItem.Type.LEGGINGS, 5,
                     ArmorItem.Type.CHESTPLATE, 7,
-                    ArmorItem.Type.HELMET, 3
+                    ArmorItem.Type.HELMET, 3,
+                    ArmorItem.Type.BODY, 8
             ),
             21,
             SoundEvents.ARMOR_EQUIP_GOLD,
