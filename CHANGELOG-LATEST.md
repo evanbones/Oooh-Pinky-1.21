@@ -1,4 +1,3 @@
 ### Added
 
-- Added Rose Gold Horse Armor.
-- Added Rose Gold Spear and Rose Gold Nautilus Armor when Vanilla Backport is installed.
+- Added a `piglinNeutralArmor` config option to stop Rose Gold Armor from keeping Piglins neutral.

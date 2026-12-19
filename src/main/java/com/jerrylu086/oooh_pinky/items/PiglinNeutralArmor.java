@@ -1,5 +1,6 @@
 package com.jerrylu086.oooh_pinky.items;
 
+import com.jerrylu086.oooh_pinky.core.Configuration;
 import net.minecraft.core.Holder;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ArmorItem;
@@ -13,6 +14,6 @@ public class PiglinNeutralArmor extends ArmorItem {
 
     @Override
     public boolean makesPiglinsNeutral(ItemStack stack, LivingEntity wearer) {
-        return true;
+        return Configuration.PIGLIN_NEUTRAL_ARMOR.get();
     }
 }
